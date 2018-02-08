@@ -29,4 +29,4 @@ y vamos avanzando por las ventanas hasta completar el proceso.
 7. Por último, subimos el programa.  
 ![](https://github.com/bytekengineering/phoenix/blob/master/tutorial_configurar_arduino/arduino7.png)  
 ## Resultado
-![](https://github.com/bytekengineering/phoenix/blob/master/tutorial_configurar_arduino/blinkphoenix.gif)  
+![](https://github.com/bytekengineering/phoenix/blob/master/tutorial_configurar_arduino/blink.gif)  
